@@ -24,12 +24,37 @@ A simple full-stack application where users can create a profile card by filling
 ## 📸 Screenshots
 
 ### 📝 User Form
-![Form](./screenshots/form.png)
+![Form](form.png)
 
 ### 🎴 User Card
-![Card](./screenshots/card.png)
+![Card](card.png)
 
 ---
+## Folder Structure
+
+User-Card-Design/
+│
+├── Backend/
+│   ├── node_modules/
+│   ├── public/
+│   │   └── card.css
+│   │
+│   ├── views/
+│   │   └── card.ejs
+│   │
+│   ├── index.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── Frontend/
+│   ├── index.html
+│   └── style.css
+│
+├── screenshots/
+│   ├── form.png
+│   └── card.png
+│
+└── README.md
 
 ## ⚙️ How to Run
 
