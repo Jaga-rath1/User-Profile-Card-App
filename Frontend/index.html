@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form action="http://localhost:3000/register" method="POST" class="form">
+            <h2>Create Profile</h2>
+
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <input type="number" name="age" placeholder="Enter your age" required>
+
+            <input type="text" name="profession" placeholder="Enter your profession" required>
+
+            <textarea name="bio" placeholder="Write your bio..." rows="4"></textarea>
+
+            <button type="submit">Create Card</button>
+        </form>
+    </div>
+
+</body>
+</html>
